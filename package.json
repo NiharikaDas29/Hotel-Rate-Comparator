@@ -1,0 +1,15 @@
+{
+  "name": "hotel-rate-comparator",
+  "private": true,
+  "workspaces": [
+    "apps/backend",
+    "apps/frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace @hotel-rate-comparator/backend",
+    "dev:worker": "npm run worker --workspace @hotel-rate-comparator/backend",
+    "dev:frontend": "npm run dev --workspace @hotel-rate-comparator/frontend",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspace @hotel-rate-comparator/backend"
+  }
+}
